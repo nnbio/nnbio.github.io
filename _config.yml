@@ -1,0 +1,66 @@
+# Site
+locale: "en-US"
+title: "Nasir Nesirli"
+name: "Nasir Nesirli"
+description: "Bioinformatician focused on microbial genomics and clinical genomics."
+url: "https://nasirnesirli.com"
+baseurl: ""
+repository: "nnbio/nnbio.github.io"
+title_separator: "-"
+timezone: Europe/Istanbul
+
+# Theme (Minimal Mistakes)
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
+search: false
+breadcrumbs: false
+
+# Hide the RSS link; the site has no posts yet.
+atom_feed:
+  hide: true
+
+# Author sidebar
+author:
+  name: "Nasir Nesirli"
+  avatar: "/assets/images/avatar.jpg"
+  bio: "Bioinformatician focused on *microbial genomics* and *clinical genomics*."
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/nnesirli"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/nnbio"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-bluesky"
+      url: "https://bsky.app/profile/nnesirli.bsky.social"
+
+# Build settings
+markdown: kramdown
+permalink: /:categories/:title/
+
+include:
+  - _pages
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
