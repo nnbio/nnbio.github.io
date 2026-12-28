@@ -1,11 +1,11 @@
 ---
 title: "Projects"
 permalink: /projects/
-excerpt: "Selected public work in microbial genomics and clinical bioinformatics."
+excerpt: "Selected public work in microbial genomics, antimicrobial resistance, and machine learning."
 author_profile: true
 ---
 
-Selected public work in microbial genomics and clinical bioinformatics.
+Selected public work in microbial genomics, antimicrobial resistance, and machine learning.
 {: .page__lead }
 
 ## Bacterial isolate genomics workflow

@@ -2,7 +2,7 @@
 locale: "en-US"
 title: "Nasir Nesirli"
 name: "Nasir Nesirli"
-description: "Bioinformatician focused on microbial genomics and clinical genomics."
+description: "Bioinformatician focused on microbial genomics, antimicrobial resistance, and machine learning."
 url: "https://nasirnesirli.com"
 baseurl: ""
 repository: "nnbio/nnbio.github.io"
@@ -23,7 +23,7 @@ atom_feed:
 author:
   name: "Nasir Nesirli"
   avatar: "/assets/images/avatar.jpg"
-  bio: "Bioinformatician focused on *microbial genomics* and *clinical genomics*."
+  bio: "Bioinformatician focused on *microbial genomics*, *antimicrobial resistance*, and *machine learning*."
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
